@@ -1,0 +1,16 @@
+while true do
+         print("The server")
+         print("Is Doom")
+         print("NOW NOW NOW NOW!!")
+         print("Trojan crash")
+         print("Trojan crash")
+         print("Trojan crash")
+         print("Trojan crash")
+         print("Trojan crash")
+         print("Trojan crash")
+         print("Trojan crash")
+         print("Trojan crash")
+         print("Trojan crash")
+         print("Trojan crash")
+      Instance.new("Part", workspace)
+end
